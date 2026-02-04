@@ -1,0 +1,26 @@
+ol {
+color: black;
+}
+p {
+background-color: rgb(lightgray);
+text-decoration: underline;
+}
+
+ul {
+font-weight: bold;
+font-size: larger;
+}
+
+body {
+background-color: lightgray; /* this is a comment */
+}
+ul {
+    font-weight : bold;
+    font-size : larger;
+    font-family : Arial, sans-serif, calibri candara segoe;
+}
+ol {
+    font-weight: normal;
+    font-size: larger;
+    font-family: Aerial, blackletter, sans-serif;
+}
