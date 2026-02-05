@@ -12,7 +12,7 @@ font-size: larger;
 }
 
 body {
-background-color: lightgray; /* this is a comment */
+background-color: rgb(3, 203, 253); /* this is a comment */
 }
 ul {
     font-weight : bold;
@@ -23,4 +23,24 @@ ol {
     font-weight: normal;
     font-size: larger;
     font-family: Aerial, blackletter, sans-serif;
+}
+
+#jobDescripton {
+    color: blue;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+#resumeUpload { /* . is for class, # is for id */
+    color: black;
+    font-size: large;
+    font-weight: bold;
+}
+
+h2, li {
+    font-family: 'fantasy', 'fantasy', cursive;
+}
+
+ol li {
+    font-family: fantasy;
 }
